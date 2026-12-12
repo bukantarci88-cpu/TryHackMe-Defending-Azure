@@ -10,7 +10,7 @@ The main goal is to reduce organizational risk. The mission statement would incl
 
 **Responsibilities**
 
-| **Monitoring** | [SOC Level 1 Analyst](https://tryhackme.com/r/resources/blog/become-level-1-soc-analyst) |
+| **Monitoring** | [SOC Level 1 Analyst]|
 | --- | --- |
 | **Triage** | [SOC Level 1 Analyst]|
 | **Incident Response** | [SOC Level 2 Analyst] |
@@ -155,9 +155,9 @@ Incidents
 
 ### Task 4 - When To Use Microsoft Sentinel
 
-When there is a necessity to monitor cloud and on-premises infrastructures for security. Surely, many security products could be used for this purpose. However, where Microsoft Sentinel separates from the crowd is its ability to enable the majority of SOC teams' tasks from a single pane and with a 360-degree bird's-eye ****approach.
+When there is a necessity to monitor cloud and on-premises infrastructures for security. Surely, many security products could be used for this purpose. However, where Microsoft Sentinel separates from the crowd is its ability to enable the majority of SOC teams' tasks from a single pane and with a 360-degree bird's-eye approach.
 
-Microsoft Sentinel serves as a solution for conducting security operations ****across cloud and on-premises environments. Security operations encompass various tasks such as:
+Microsoft Sentinel serves as a solution for conducting security operations across cloud and on-premises environments. Security operations encompass various tasks such as:
 
 - Visualizing log data
 - Detecting anomalies
@@ -183,7 +183,7 @@ Also, some of Microsoft Sentinel's additional features are:
 If the organization has requirements such as:
 
 - Support for data from multiple cloud environments
-- Features and functionality necessary for a Security Operations Center (SOC) ****without excessive administrative overhead
+- Features and functionality necessary for a Security Operations Center (SOC) without excessive administrative overhead
 
 Microsoft Sentinel would be a great fit to address these requirements.
 

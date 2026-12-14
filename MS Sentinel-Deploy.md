@@ -1,4 +1,4 @@
-MS Sentinel - Deploy
+# MS Sentinel - Deploy
 
 ### Task 1 - Getting Ready for Deployment
 
@@ -81,34 +81,22 @@ Microsoft Sentinel workspace
 
 1. In the Azure portal, search for **Sentinel** at the search bar and select **Microsoft Sentinel**.
     
-    ![A search result for "sentinel" in the azure portal. The search results are categorized under "All" and "Services," with one service listed: "Microsoft Sentinel."](https://cdn-images.tryhackme.com/user-uploads/5efbaebdaaea011c857b438d/room-content/1055a9a1625f32cba18ffd38dc0badae.png)
-    
 2. Since there is no previously created Log Analytics workspace with Sentinel enabled, select **Create Microsoft Sentinel**.
     
-    ![Microsoft Azure portal interface for Microsoft Sentinel. The screen shows that there are no Microsoft Sentinel instances currently displayed.](https://cdn-images.tryhackme.com/user-uploads/5efbaebdaaea011c857b438d/room-content/c5fb6a9c7bb738b0fdb53229c572d9c4.png)
-    
 3. As mentioned earlier, creating a Microsoft Sentinel instance enables or adds the service ****to a LAW. First, we need to create a LAW instance by clicking **Create a new workspace**.
-    
-    ![Microsoft Azure interface for adding Microsoft Sentinel to a workspace. The screen indicates that no workspaces are found and provides an option to create a new workspace.](https://cdn-images.tryhackme.com/user-uploads/5efbaebdaaea011c857b438d/room-content/443d3560682aabf4df92c933421464d5.png)
     
 4. Provide the below details and click **Create + Review**, followed by clicking **Create**.
     - **Subscription:** Select the subscription available in the drop-down
     - **Resource Group:** Select the resource group available in the drop-down
     - **Name**: Name of LAW instance
     - **Region**: Azure region where the **ingested log data will reside**. This setting is significant as the organization might have certain data residency requirements. It is important to note that once created, the **region of a LAW cannot be changed**
-        
-        ![The "Create Log Analytics workspace" page in Microsoft Azure, which is used to set up a workspace for storing and querying log data.](https://cdn-images.tryhackme.com/user-uploads/5efbaebdaaea011c857b438d/room-content/f3837c897f85978e022a4d964c757dd4.png)
-        
 
 **Adding Microsoft Sentinel to a Log Analytics Workspace**
 
 1. Now, we can add Microsoft Sentinel ****to the previously created LAW by clicking the **Add** button at the bottom.
-    
-    ![Microsoft Azure portal showing the "Add Microsoft Sentinel to a workspace" page.](https://cdn-images.tryhackme.com/user-uploads/5efbaebdaaea011c857b438d/room-content/3ae134fe71f3a478863678aeb9ad9f2f.png)
-    
+
 2. After a while, Microsoft Sentinel is ready to go.
-    
-    ![Microsoft Sentinel dashboard, showing the News & guides pane.](https://cdn-images.tryhackme.com/user-uploads/5efbaebdaaea011c857b438d/room-content/3f2fbb0992064727fc50a0b79cfb4bb7.png)
+   
     
     **Answer the questions below**
     

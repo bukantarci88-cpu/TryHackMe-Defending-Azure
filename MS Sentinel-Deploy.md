@@ -4,7 +4,7 @@
 
 | **Azure Resource** | **Azure Service** |
 | --- | --- |
-| Something you do create ****in Azure | Something you do NOT create ****in Azure |
+| Something you do create in Azure | Something you do NOT create in Azure |
 | An instance | It is always there, provided for you |
 | Consumes either computing, networking, or storage | Gets added to a resource OR enabled ****for a resource |
 | - | To provide additional functionality to that resource |
@@ -24,7 +24,7 @@ When it comes to implementing Microsoft Sentinel, there are mainly three options
         - **Bandwidth costs** due to logs travelling across regions
         - **Data governance issues** due to data residency requirements
 - **Single Tenant - Multiple Log Analytics workspaces (Regional)**
-    - In order to address the logs travelling across regions, regional LAWs ****can be created in different regions.
+    - In order to address the logs travelling across regions, regional LAWs can be created in different regions.
     - Although this might address bandwidth costs and data governance concerns, on the other hand, it will bring other concerns, such as:
         - No central pane of glass
         - Granular access control
@@ -34,7 +34,7 @@ When it comes to implementing Microsoft Sentinel, there are mainly three options
     - An example of this architecture would be cloud service providers.
         - I.e., when a security organization needs to monitor other organizations' Microsoft Sentinel deployments.
 
-To recap, on a high level, the following considerations ****will shape your Microsoft Sentinel architecture and deployment options:
+To recap, on a high level, the following considerations will shape your Microsoft Sentinel architecture and deployment options:
 
 - Tenancy
 - Compliance
@@ -59,8 +59,8 @@ What Log Analytics workspaces are in Microsoft Sentinel:
 
 1. **Data collection:** Log Analytics workspaces serve as centralized repositories where log data from different sources, such as security devices, servers, applications, and cloud services, can be aggregated. These sources include Azure services like Microsoft Defender for Cloud, Microsoft Entra ID, Azure Monitor, and non-Azure sources through agents or connectors.
 2. **Data storage:** Log Analytics workspaces store the collected log data in a structured format, typically utilizing the Log Analytics data model. This model enables efficient querying and analysis of large volumes of data. The data is retained based on the configured retention settings, allowing for historical analysis and compliance requirements.
-3. **Querying and analysis:** Users can leverage the Log Analytics query language, **Kusto Query Language (KQL),** to analyze the log data ****stored in the workspace. KQL provides a powerful and flexible way to query and manipulate data, enabling security analysts to identify patterns, anomalies, and potential threats within their environment.
-4. **Visualization and reporting:** Log Analytics workspaces offer ****built-in visualization tools and dashboards ****to help users visualize query results and key metrics. These visualizations can aid in understanding the environment's security posture, detecting trends, and identifying areas that require attention.
+3. **Querying and analysis:** Users can leverage the Log Analytics query language, **Kusto Query Language (KQL),** to analyze the log data stored in the workspace. KQL provides a powerful and flexible way to query and manipulate data, enabling security analysts to identify patterns, anomalies, and potential threats within their environment.
+4. **Visualization and reporting:** Log Analytics workspaces offer built-in visualization tools and dashboards to help users visualize query results and key metrics. These visualizations can aid in understanding the environment's security posture, detecting trends, and identifying areas that require attention.
 5. **Integration with Microsoft Sentinel:** Log Analytics workspaces are tightly integrated with Microsoft Sentinel, Microsoft's cloud-native SIEM (Security Information and Event Management) solution. Microsoft Sentinel utilizes the data stored in Log Analytics workspaces to perform advanced threat detection, hunting, and investigation activities. Sentinel leverages machine learning, behavioral analytics, and threat intelligence to detect and respond to security threats in real-time.
 
 Answer the questions below
@@ -81,22 +81,26 @@ Microsoft Sentinel workspace
 
 1. In the Azure portal, search for **Sentinel** at the search bar and select **Microsoft Sentinel**.
     
+
 2. Since there is no previously created Log Analytics workspace with Sentinel enabled, select **Create Microsoft Sentinel**.
+
     
-3. As mentioned earlier, creating a Microsoft Sentinel instance enables or adds the service ****to a LAW. First, we need to create a LAW instance by clicking **Create a new workspace**.
+3. As mentioned earlier, creating a Microsoft Sentinel instance enables or adds the service to a LAW. First, we need to create a LAW instance by clicking **Create a new workspace**.
+    
     
 4. Provide the below details and click **Create + Review**, followed by clicking **Create**.
     - **Subscription:** Select the subscription available in the drop-down
     - **Resource Group:** Select the resource group available in the drop-down
     - **Name**: Name of LAW instance
     - **Region**: Azure region where the **ingested log data will reside**. This setting is significant as the organization might have certain data residency requirements. It is important to note that once created, the **region of a LAW cannot be changed**
+    
 
 **Adding Microsoft Sentinel to a Log Analytics Workspace**
 
 1. Now, we can add Microsoft Sentinel ****to the previously created LAW by clicking the **Add** button at the bottom.
-
+    
 2. After a while, Microsoft Sentinel is ready to go.
-   
+    
     
     **Answer the questions below**
     
@@ -126,8 +130,8 @@ The default authentication method is to use the free Microsoft Authenticator app
 
 **Role:** You are logged in with the following Azure job function role assignments:
 
-- [Log Analytics Contributor](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/analytics#log-analytics-contributor)
-- [Microsoft Sentinel Contributor](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/security#microsoft-sentinel-contributor)
+- [Log Analytics Contributor]
+- [Microsoft Sentinel Contributor]
 
 **Lab scenario:** A SIEM product needs to be utilized as part of organizational security policies. Your initial assignment is to onboard Microsoft Sentinel for the organization. You will:
 
@@ -136,7 +140,7 @@ The default authentication method is to use the free Microsoft Authenticator app
 
 **Step 1: Create a Log Analytics Workspace (LAW)**
 
-- Log into the [Azure portal](https://portal.azure.com/) using your lab credentials (make sure you first logged out of any previous lab account).
+- Log into the [Azure portal] using your lab credentials (make sure you first logged out of any previous lab account).
 - Using the top search bar, search for "**Sentinel**" and select "**Microsoft Sentinel**" in the dropdown.
 - Click **Create Microsoft Sentinel.**
 - On the **Add Microsoft Sentinel to a workspace** page, click **Create a new workspace**.

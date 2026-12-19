@@ -25,12 +25,12 @@ incident
 
 ### Task 3 - Incidents Overview
 
-Let's see how Microsoft Sentinel ****presents these concepts and what additional information is available for investigation.
+Let's see how Microsoft Sentinel presents these concepts and what additional information is available for investigation.
 
  <img width="1028" height="526" alt="image" src="https://github.com/user-attachments/assets/4181ac7a-5c67-4853-8e63-7aeba0221a32" />
 
 
-1. Showing the number of **Open**, **New**, ****and **Active** incidents.
+1. Showing the number of **Open**, **New**, and **Active** incidents.
 2. Show **all incidents** based on the filters applied, e.g., the last 30 days.
 3. **Incident management details** for the selected incident: This part will be relevant later when we discuss **triaging** and **taking ownership** of an incident.
     - **Owner:** Unassigned or assigned owner
@@ -198,8 +198,6 @@ At this point, we have enough evidence to conclude that this incident needs to b
 - Create a **task** for **threat hunting** and click **Save**.
 - Finally, using the left pane, **assign** the incident to the **SOC LVL 2 Analysts** group.
 
-![User profile photo.](https://tryhackme.com/_next/static/immutable/media/avatar.0ujcpx05v85k0.svg)
-
 **Answer the questions below**
 
 > What is the MITRE Tactics classification for Solorigate incidents?
@@ -220,7 +218,7 @@ Korea
 > Now, dive back into the alert logs for this incident. Which disabled account was targeted by attackers?
 > 
 
-[johns@m365x816222.onmicrosoft.com](mailto:johns@m365x816222.onmicrosoft.com)
+[johns@m365x816222.onmicrosoft.com]
 
 Correct Answer
 

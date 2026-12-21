@@ -20,14 +20,14 @@
 | Aggregation/ Grouping | **SELECT DISTINCT column FROM table_name** | **table_name | summarize by column** |
 | Aggregation/ Grouping | **SELECT AVG(column1), SUM(column2) FROM table_name** | **table_name | summarize AvgColumn1=avg(column1), SumColumn2=sum(column2)** |
 | Aggregation/ Grouping | **SELECT COUNT(\*) FROM dependencies GROUP BY name HAVING COUNT(\*) > 3** | **table_name | summarize Count = count() by name | where Count > 3** |
-| Select data from a table | **SELECT TOP 10 * FROM table_name** | **table_name | take 10** |
-| Filtering data | **SELECT * FROM table_name WHERE condition** | **table_name | where condition** |
-| Top n by measure | **SELECT * FROM table_name ORDER BY column** | **table_name | order by column asc** |
-| Top n by measure | **SELECT TOP 10 * FROM table_name** | **table_name | top 10 by *** |
-| Join | **SELECT * FROM table1 INNER JOIN table2 ON table1.column = table2.column** | **table_name | join kind=inner table2 on $left.column == $right.column** |
-| Select data from a table | **SELECT name, resultCode FROM dependencies** | **table_name | project name, resultCode** |
-| Subquery | **SELECT column1 FROM (SELECT * FROM table_name) AS subquery** | **let subquery = table_name; subquery | project column1;** |
-| Comparison operator (date) | **SELECT * FROM dependencies WHERE timestamp > getdate()-1** | **table_name | where timegenerated > ago(1d)** |
+| Select data from a table | **SELECT TOP 10 * FROM table_name** | table_name | take 10 |
+| Filtering data | **SELECT * FROM table_name WHERE condition** | table_name | where condition |
+| Top n by measure | **SELECT * FROM table_name ORDER BY column** | table_name | order by column asc |
+| Top n by measure | **SELECT TOP 10 * FROM table_name** | table_name | top 10 by |
+| Join | **SELECT * FROM table1 INNER JOIN table2 ON table1.column = table2.column** | table_name | join kind=inner table2 on $left.column == $right.column |
+| Select data from a table | **SELECT name, resultCode FROM dependencies** | table_name | project name, resultCode |
+| Subquery | **SELECT column1 FROM (SELECT * FROM table_name) AS subquery** | let subquery = table_name; subquery | project column1; |
+| Comparison operator (date) | **SELECT * FROM dependencies WHERE timestamp > getdate()-1** | table_name | where timegenerated > ago(1d) |
 
 **Answer the questions below**
 
